@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Babudi ❤️</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom right, #ffe6eb, #fff5f7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    max-width: 350px;
+}
+h1 {
+    font-size: 24px;
+}
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #ff4d6d;
+    color: white;
+    font-size: 16px;
+}
+.hidden {
+    display: none;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>For My Sweetest Babudi 💖</h1>
+
+    <div id="cover">
+        <p>Tap to open your little surprise 💌</p>
+        <button onclick="showMessage()">Open</button>
+    </div>
+
+    <div id="message" class="hidden">
+        <p>
+        From your Shonuli to my sweetest Babudi,<br><br>
+        You make my heart feel safe, loved, and completely yours every single day. ❤️
+        </p>
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("cover").style.display = "none";
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
